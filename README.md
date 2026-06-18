@@ -177,29 +177,50 @@ Execution time depends on computer specifications but is typically a few minutes
 
 ---
 
-# Streamlit Dashboard
+# Dashboards
 
-After execution, the Streamlit dashboard opens automatically in the default web browser.
+The project provides two complementary dashboard interfaces.
 
-If it does not open automatically, launch it manually:
+## 1. Plotly Presentation Dashboard
 
-```cmd
+The Plotly presentation dashboard is generated automatically and opened after the experiment completes.
+
+Location:
+```text
+interactive_charts/presentation_dashboard.html
+```
+This dashboard provides:
+
+* Interactive figures used in the study
+* Energy-consumption comparisons
+* Energy-saving analysis
+* Compliance analysis
+* Switching behaviour analysis
+* Reinforcement-learning training curves
+* Workspace illumination timelines
+
+If the dashboard does not open automatically, it can be opened manually:
+```tetxt
+start interactive_charts\presentation_dashboard.html
+```
+
+## 2. Streamlit Monitoring Dashboard
+
+The Streamlit dashboard is launched automatically after the experiment completes.
+
+If required, it can also be started manually:
+```text
 streamlit run dashboard.py
 ```
-
 or
-
-```cmd
+```text
 python -m streamlit run dashboard.py
 ```
-
 The dashboard is available at:
-
 ```text
 http://localhost:8501
 ```
-
-The dashboard provides:
+The Streamlit dashboard provides:
 
 * Executive KPI summaries
 * Controller comparisons
@@ -210,23 +231,17 @@ The dashboard provides:
 * Scenario filtering
 * Downloadable result tables
 * Interactive visualisations
+* Qualitative controller demonstrations
+* Qualitative Demonstration
 
----
-
-# Qualitative Demonstration
-
-The Streamlit application includes a dedicated **Qualitative Demo** page located in:
-
+The Streamlit application includes a dedicated Qualitative Demo page located in:
 ```text
 pages/2_Qualitative_Demo.py
 ```
-
-After launching the dashboard, select:
-
+After launching the Streamlit dashboard, select:
 ```text
 Qualitative Demo
 ```
-
 from the sidebar.
 
 The demonstration includes:
