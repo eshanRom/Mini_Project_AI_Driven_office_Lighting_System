@@ -151,11 +151,12 @@ This command automatically:
 2. Trains the reinforcement-learning agents.
 3. Evaluates all six controllers.
 4. Generates all datasets used in the dissertation.
-5. Recreates the dissertation figures.
+5. Recreates the figures.
 6. Generates interactive Plotly visualisations.
 7. Creates performance-comparison datasets.
-8. Launches the Streamlit dashboard.
-9. Opens the dashboard in the default web browser.
+8. Opens the standalone Plotly presentation dashboard.
+9. Launches the Streamlit dashboard.
+10. Opens the Streamlit dashboard in the default web browser.
 
 ---
 
